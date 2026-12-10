@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html>
+    <head>
+    <title> Your Daily organizer app </title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+
+    </head>
+    <body>
+        <header> 
+            <h1 id="main-title"> Your Daily organizer app! </h1>
+            <p> Plan your day by adding task and to-do's for the week </p>
+        </header>
+
+        <main>
+
+                <!-- Adding a task function -->
+
+            <section id="add-task">
+                <h3> Add a Task</h3>
+
+                <div>
+                    <form>
+                        <input type="text" placeholder="Task">
+                        <select>
+                            <option>Monday</option>
+                            <option>Tuesday</option>
+                            <option>Wednesday</option>
+                            <option>Thursday</option>
+                            <option>Friday</option>
+                            <option>Saturday</option>
+                            <option>Sunday</option>
+                        </select>
+                        <input type="time">
+                        <button>Add</button>
+                    </form>
+                </div>
+            </section>
+
+            
+            <!-- The week and weather formats -->
+
+            <div style="display: flex; gap: 40px; align-items: flex-start;">
+            <section id="left-side" style="flex: 1;">
+                <h2 id="week-title"> The week</h2>
+                <div id="days" style="display: flex; gap: 20px;">
+                <div class="weekday">
+                    <h3>Monday</h3>
+                    <ul></ul>
+                </div>
+                <div class="weekday">
+                    <h3>Tuesday</h3>
+                    <ul></ul>
+                </div>
+                <div class="weekday">
+                    <h3>Wednesday</h3>
+                    <ul></ul>
+                </div>
+                <div class="weekday">
+                    <h3>Thursday</h3>
+                    <ul></ul>
+                </div>
+                <div class="weekday">
+                    <h3>Friday</h3>
+                    <ul></ul>
+                </div>
+                <div class="weekday">
+                    <h3>Saturday</h3>
+                    <ul></ul>
+                </div>
+                <div class="weekday">
+                    <h3>Sunday</h3>
+                    <ul></ul>
+                </div>
+                </div>
+            </section>
+
+
+            <!-- Weather API call section-->
+
+            <section id="right-side">
+                <h2 id="weather-title"> Weather </h2>
+                <form id="weather-form">
+                    <input type="text" id="city" placeholder="City">
+                    <button> Check week</button>
+                </form>
+                <p id="weather-status"></p>
+                <ul id="forecast"></ul>
+            </section>
+
+
+
+
+            </div>
+        </main>
+    </body>
+
+</html>

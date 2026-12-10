@@ -1,0 +1,63 @@
+html,
+body {
+    background-color: #202124;
+    color: #e8eaed;
+    font-family: "Google Sans", sans-serif;
+}
+
+button,
+input,
+select {
+    font-family: "Google Sans", sans-serif;
+}
+
+header {
+    text-align: center;
+}
+
+#main-title {
+    padding: 5px;
+    
+}
+#add-task {
+    padding: 50px;
+    border-radius: 25px;
+    text-align: center;
+}
+
+#right-side {
+    border-radius: 48px;
+    padding: 32px;
+    min-height: 460px;
+    width: 320px;
+}
+
+#left-side {
+    border-radius: 48px;
+    padding: 32px;
+    min-height: 460px;
+    display: flex;
+    flex-direction: column;
+}
+
+#days {
+    flex: 1;
+}
+
+#days div {
+    flex: 1 1 0;
+    min-width: 0;
+    padding: 16px;
+    text-align: center;
+}
+#weather-form {
+    text-align: center;
+}
+
+#week-title {
+    text-align: center;
+}
+#weather-title {
+    text-align: center;
+
+}
