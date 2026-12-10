@@ -1,14 +1,24 @@
 html,
 body {
     background-color: #202124;
-    color: #e8eaed;
+    color: white;
     font-family: "Google Sans", sans-serif;
+    color-scheme: dark;
 }
 
 button,
 input,
 select {
     font-family: "Google Sans", sans-serif;
+}
+
+button {
+    background: #5351ad;
+    color: #202124;
+    border: 0;
+    border-radius: 8px;
+    padding: 8px 10px;
+    cursor: pointer;
 }
 
 header {
@@ -26,6 +36,7 @@ header {
 }
 
 #right-side {
+    background-color: #303134;
     border-radius: 48px;
     padding: 32px;
     min-height: 460px;
@@ -33,6 +44,7 @@ header {
 }
 
 #left-side {
+    background-color: #303134;
     border-radius: 48px;
     padding: 32px;
     min-height: 460px;
@@ -74,13 +86,31 @@ header {
     border: 1px solid rgba(255, 255, 255, 0.35);
     border-radius: 12px;
     padding: 8px 10px;
-    margin: 8px 0;
+    margin: 8px -16px;
     text-align: left;
     font-size: 14px;
+    width: calc(100% + 32px);
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    min-width: 0;
+    overflow-wrap: anywhere;
 }
 
 .task-delete {
-    margin-left: 8px;
+    align-self: center;
+    line-height: 1;
+    background: none;
+    color: grey;
+    border: 0;
+    padding: 0;
+    font-size: smaller;
+    opacity: 0;
+}
+
+.task-item:hover .task-delete {
+    opacity: 1;
 }
 
 /* Forecast list */
@@ -99,4 +129,8 @@ header {
     margin: 8px 0;
     text-align: left;
     font-size: 14px;
+}
+
+hr {
+    width: 80%;
 }
