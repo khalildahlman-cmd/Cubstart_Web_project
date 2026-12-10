@@ -22,19 +22,19 @@
                 <h3> Add a Task</h3>
 
                 <div>
-                    <form>
-                        <input type="text" placeholder="Task">
-                        <select>
-                            <option>Monday</option>
-                            <option>Tuesday</option>
-                            <option>Wednesday</option>
-                            <option>Thursday</option>
-                            <option>Friday</option>
-                            <option>Saturday</option>
-                            <option>Sunday</option>
+                    <form id="task-form">
+                        <input type="text" id="task-name" placeholder="Task">
+                        <select id="task-day">
+                            <option value="Monday">Monday</option>
+                            <option value="Tuesday">Tuesday</option>
+                            <option value="Wednesday">Wednesday</option>
+                            <option value="Thursday">Thursday</option>
+                            <option value="Friday">Friday</option>
+                            <option value="Saturday">Saturday</option>
+                            <option value="Sunday">Sunday</option>
                         </select>
-                        <input type="time">
-                        <button>Add</button>
+                        <input type="time" id="task-time">
+                        <button type="submit">Add</button>
                     </form>
                 </div>
             </section>
@@ -48,31 +48,31 @@
                 <div id="days" style="display: flex; gap: 20px;">
                 <div class="weekday">
                     <h3>Monday</h3>
-                    <ul></ul>
+                    <ul id="list-Monday"></ul>
                 </div>
                 <div class="weekday">
                     <h3>Tuesday</h3>
-                    <ul></ul>
+                    <ul id="list-Tuesday"></ul>
                 </div>
                 <div class="weekday">
                     <h3>Wednesday</h3>
-                    <ul></ul>
+                    <ul id="list-Wednesday"></ul>
                 </div>
                 <div class="weekday">
                     <h3>Thursday</h3>
-                    <ul></ul>
+                    <ul id="list-Thursday"></ul>
                 </div>
                 <div class="weekday">
                     <h3>Friday</h3>
-                    <ul></ul>
+                    <ul id="list-Friday"></ul>
                 </div>
                 <div class="weekday">
                     <h3>Saturday</h3>
-                    <ul></ul>
+                    <ul id="list-Saturday"></ul>
                 </div>
                 <div class="weekday">
                     <h3>Sunday</h3>
-                    <ul></ul>
+                    <ul id="list-Sunday"></ul>
                 </div>
                 </div>
             </section>
@@ -84,7 +84,7 @@
                 <h2 id="weather-title"> Weather </h2>
                 <form id="weather-form">
                     <input type="text" id="city" placeholder="City">
-                    <button> Check week</button>
+                    <button type="submit">Check week</button>
                 </form>
                 <p id="weather-status"></p>
                 <ul id="forecast"></ul>
@@ -95,6 +95,7 @@
 
             </div>
         </main>
+        <script src="script.js"></script>
     </body>
 
 </html>
